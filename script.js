@@ -13,11 +13,32 @@ const SHIP_IMAGES = {
   MANPO: "images/naveMANPO.png"
 };
 
-// Lista oggetti bonus (inserisci tutti gli oggetti come da specifica)
+// Lista degli oggetti bonus (25)
 const bonusObjects = [
   { id: 1, name: "Scudo Bio-Cibernetico", type: "Difensivo", effect: "Aumenta la DEF di tutte le carte in campo del giocatore di +8 per un round.", image: "images/oggetto1.png" },
   { id: 2, name: "Carapace Corazzato", type: "Difensivo", effect: "Le carte Granito in campo diventano immuni agli attacchi diretti per un round.", image: "images/oggetto2.png" },
-  // … (inserire gli altri oggetti come nell’elenco originale)
+  { id: 3, name: "Generatori di Campo Protettivo", type: "Difensivo", effect: "Riduce l'ATK di tutte le carte avversarie di -5 per un round.", image: "images/oggetto3.png" },
+  { id: 4, name: "Armatura Simbiotica", type: "Difensivo", effect: "La carta più debole del giocatore ottiene +10 DEF. Persistente finché non viene distrutta.", image: "images/oggetto4.png" },
+  { id: 5, name: "Placca Anti-Esplosione", type: "Difensivo", effect: "Protegge una carta dall'eliminazione automatica in caso di attacco con valore primario doppio.", image: "images/oggetto5.png" },
+  { id: 6, name: "Lama Plasma-Risonante", type: "Offensivo", effect: "Aumenta l'ATK di una carta scelta di +12, ma riduce il suo MAP di -5.", image: "images/oggetto6.png" },
+  { id: 7, name: "Proiettile Neuro-Sincronico", type: "Offensivo", effect: "Distrugge una carta avversaria con TOT inferiore a 50.", image: "images/oggetto7.png" },
+  { id: 8, name: "Cannone Particellare", type: "Offensivo", effect: "Permette a una carta di attaccare due volte nel turno.", image: "images/oggetto8.png" },
+  { id: 9, name: "Sferza Fotonica", type: "Offensivo", effect: "Un attacco ignora la DEF della carta avversaria. Durata: 1 utilizzo.", image: "images/oggetto9.png" },
+  { id: 10, name: "Iniettore di Veleno Genetico", type: "Offensivo", effect: "Diminuisce il TOT di una carta avversaria di -8 per due turni.", image: "images/oggetto10.png" },
+  { id: 11, name: "Matrice di Calcolo Tattico", type: "Strategico", effect: "Aumenta il valore più basso di una carta (ATK, HEL, DEF, MAP, o DEX) del 50% per un turno.", image: "images/oggetto11.png" },
+  { id: 12, name: "Dispositivo di Teletrasporto", type: "Strategico", effect: "Permette di scambiare una carta in campo con una dalla mano.", image: "images/oggetto12.png" },
+  { id: 13, name: "Codice di Override", type: "Strategico", effect: "Controlla una carta avversaria per un turno.", image: "images/oggetto13.png" },
+  { id: 14, name: "Generatore di Ologrammi", type: "Strategico", effect: "Nasconde una carta per due turni, impedendo attacchi diretti su di essa o essere bersagliata da un dono.", image: "images/oggetto14.png" },
+  { id: 15, name: "Impulso Elettromagnetico", type: "Strategico", effect: "Disattiva i Doni di tutte le carte avversarie per un round.", image: "images/oggetto15.png" },
+  { id: 16, name: "Unità Medica Avanzata", type: "Supporto", effect: "Permette di annullare un effetto negativo su una carta alleata.", image: "images/oggetto16.png" },
+  { id: 17, name: "Scanner del Futuro", type: "Supporto", effect: "Consente di scoprire 3 carte coperte e evitare l'attivazione degli effetti di una di queste.", image: "images/oggetto17.png" },
+  { id: 18, name: "Modulo di Energia Alieno", type: "Supporto", effect: "Aumenta il TOT di tutte le carte dello stesso estro di +5 per 2 turni.", image: "images/oggetto18.png" },
+  { id: 19, name: "Amplificatore Psionico", type: "Supporto", effect: "Aumenta la DEX di una carta Illusio di +10.", image: "images/oggetto19.png" },
+  { id: 20, name: "Protocolli di Ricostruzione", type: "Supporto", effect: "Rende una carta distrutta riutilizzabile, viene rimessa nel mazzo, ma con TOT ridotto del 50%.", image: "images/oggetto20.png" },
+  { id: 21, name: "Cristallo Omniversale", type: "Raro", effect: "Aumenta di +10 tutti i valori di una carta per un turno.", image: "images/oggetto21.png" },
+  { id: 22, name: "Virus della Corruzione", type: "Raro", effect: "Diminuisce TOT di tutte le carte avversarie di -5 per tre turni.", image: "images/oggetto22.png" },
+  { id: 23, name: "Frattura Dimensionale", type: "Raro", effect: "Annulla gli effetti attivi di una carta avversaria per un turno.", image: "images/oggetto23.png" },
+  { id: 24, name: "Nucleo Singolare", type: "Raro", effect: "Aumenta il TOT della carta più debole in campo a pari valore con quella più forte.", image: "images/oggetto24.png" },
   { id: 25, name: "Arma Finale Xenogenetica", type: "Raro", effect: "Distrugge una nave ignorando scudi e guardiani ma tu distruggi la carta con il TOT più alto sul tuo lato del campo.", image: "images/oggetto25.png" }
 ];
 
